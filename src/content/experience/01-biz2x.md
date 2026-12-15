@@ -5,8 +5,9 @@ start: Aug 2026
 end: Present
 location: Noida, Uttar Pradesh
 order: 1
-tags: [Cursor SDK, GitLab, Jira, MCP, Kiro, Python]
+tags: [Python, pgvector, Hybrid Retrieval, HyDE, GCP Cloud Run, Cursor SDK, MCP, GitLab]
 ---
-- Build an internal **AI Engineering Platform** that indexes **400+ company repositories** alongside Jira tickets, analyses tickets against relevant code and similar historical work, and generates detailed **Cursor-ready implementation prompts** with an average confidence score of about **77/100**.
-- Develop cloud execution workflows that provision isolated virtual machines, pull the required repositories, run generated prompts through the **Cursor SDK** and open **GitLab merge requests**; MR webhooks automatically run AI-based code analysis and publish review feedback.
-- Implement organisation-wide AI tool usage monitoring for **Cursor and Kiro**, and maintain knowledge bases for **10+ projects** exposed through **MCP connectors** for context-aware retrieval during development.
+- Build an **AI Engineering Platform** indexing **400+ repositories** and historical Jira tickets in **pgvector**, combining hybrid retrieval, **HyDE**, and code knowledge-graph dependency edges to generate **Cursor-ready prompts**.
+- Engineer an incremental indexing pipeline where push/merge webhooks on release and structured branches trigger **Google Cloud Run** jobs to refresh vector embeddings on code changes, paired with weekly Jira ticket bootstrapping.
+- Evaluate retrieval and LLM output quality via an **80/20 confidence rubric** (80% deterministic: evidence completeness, omitted evidence, HyDE, prompt coverage; 20% LLM scoring), averaging **77/100** across generated prompts.
+- Develop isolated-VM agent workflows via **Cursor SDK** to open **GitLab merge requests** with automated webhook AI code reviews, while exposing **10+ MCP project knowledge bases** and org-wide **Cursor/Kiro** usage analytics.

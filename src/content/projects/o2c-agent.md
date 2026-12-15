@@ -1,21 +1,23 @@
 ---
 title: O2C Agent
-tagline: AI-powered Order-to-Cash workflow platform with human-in-the-loop escalation.
+tagline: Multi-agent Order-to-Cash platform with durable Postgres checkpointing, semantic matching, and HITL controls.
 order: 1
-tech: [Python, FastAPI, PostgreSQL, Ollama, React, Microsoft Agent Framework, Celery, Redis, Docker]
+tech: [Python, FastAPI, Microsoft Agent Framework, PostgreSQL, ChromaDB, GLiNER, XGBoost, Celery, Redis, Docker, React]
 links:
   - { label: Source on GitHub, url: "https://github.com/Techietal/Order-To-Cash-Agent" }
 highlights:
-  - 90% automated order processing across key workflow stages
-  - JWT auth + RBAC-secured REST APIs
-  - Celery + Redis background processing, Dockerised
+  - 5 tool-using domain agents with depth-guarded handoffs and primary/fallback LLM routing
+  - Custom async PostgreSQL JSONB checkpointing (psycopg3) for durable memory & HITL resume
+  - ChromaDB semantic matching (all-MiniLM-L6-v2), GLiNER NER, and XGBoost risk scoring
+  - RBAC-secured FastAPI control plane, JWT auth, Celery/Redis queues, Dockerized stack
 color: mint
 featured: true
 ---
 ## What it does
-An AI-assisted workflow automation platform covering the full order-to-cash cycle: customer onboarding, KYC handling, order processing, invoice tracking, dispute management, email intake and human-in-the-loop escalation.
+An AI-powered Order-to-Cash (O2C) multi-agent automation platform covering customer KYC onboarding, credit & fraud screening, cash application, dispute resolution, and collections with human-in-the-loop (HITL) escalation.
 
 ## What I built
-- Operational workflow modules that achieve **90% automated order processing** across key workflow stages.
-- REST APIs and PostgreSQL data models with **JWT authentication** and **RBAC-secured endpoints**.
-- Background processing with **Celery jobs** and **Redis**, packaged as a **Dockerised** deployment.
+- **5 tool-using domain agents** (KYC, Credit, Cash Application, Disputes, Collections) on **Microsoft Agent Framework** with depth-guarded agent-to-agent handoffs, proactive lifespan monitoring, and primary/fallback LLM routing — automating **90% of order stages**.
+- Custom async **PostgreSQL JSONB checkpointing** (`psycopg3`) implementing MAF's checkpoint protocol for durable agent memory and tool-level HITL pause/resume via `audit_log` sentinels.
+- Semantic remittance-to-invoice matching and customer deduplication across 6 cosine-indexed **ChromaDB** collections (`all-MiniLM-L6-v2`), paired with **GLiNER** entity extraction and **XGBoost** risk scoring.
+- **RBAC-secured FastAPI** control-plane APIs, PostgreSQL run-lifecycle tracking, JWT auth, **Celery/Redis** background queues, and Dockerized deployment with a **React** portal.

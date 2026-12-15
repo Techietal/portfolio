@@ -7,71 +7,75 @@ name: Silaparasetti Lohith
 alternateName: Lohith Silaparasetti
 shortName: Lohith
 initials: SL
-role: AI/ML Engineer
+role: Software Engineer (AI/ML)
 location: Noida, Uttar Pradesh, India
 availability: Open to opportunities        # shown in the nav pill; leave empty to hide
 
 seo:
-  title: Silaparasetti Lohith — AI/ML Engineer & Published Researcher
+  title: Silaparasetti Lohith — Software Engineer (LLM Agents, RAG & FastAPI)
   description: >-
-    Silaparasetti Lohith is an AI/ML engineer building agentic systems, RAG and MCP
-    tooling. Published in Scientific Reports (Nature Portfolio) and IEEE. ICPC Rank 73.
-  keywords: [Silaparasetti Lohith, AI engineer, agentic AI, multi-agent systems, RAG, MCP, LangGraph, cloud scheduling research]
+    Silaparasetti Lohith is a Software Engineer building production LLM agents,
+    hybrid RAG (pgvector), and FastAPI systems. Published in Scientific Reports & IEEE.
+  keywords: [Silaparasetti Lohith, Software Engineer, AI engineer, LLM agents, multi-agent systems, hybrid RAG, pgvector, MCP, LangGraph, FastAPI, cloud scheduling research]
   # Google Search Console → "HTML tag" verification: paste only the content="..." value here.
   googleSiteVerification: "XuIenk2df84urgE55i5p8ov_MvmSiGLuU2vCFMWiqd0"
 
 hero:
-  eyebrow: AI/ML Engineer · Published Researcher · Gold Medalist
+  eyebrow: Software Engineer · LLM Agents & RAG · Gold Medalist
   # Words wrapped in [square brackets] get the pink highlighter.
   headlineLines:
     - Agents that [ship.]
     - Research that [publishes.]
   intro: >-
-    I'm Lohith — I build AI engineering platforms, multi-agent pipelines and the
-    backend systems behind them, with published research on scheduling in
-    heterogeneous cloud systems.
+    I'm Lohith — I build production LLM agents, semantic search and RAG pipelines
+    on pgvector, and reliable Python/FastAPI backends, alongside published research
+    in heterogeneous cloud scheduling.
   primaryCta: { label: See the work ↗, href: "#work" }
   secondaryCta: { label: Download resume ↓, href: /silaparasetti-lohith-resume.pdf }
   sticker: ICPC Rank 73!
   posterTopLeft: SL® · NOIDA, IN
   posterTopRight: EST. 2022
-  posterBottom: Gold medalist. Published researcher.
+  posterBottom: Institute gold medalist. Published researcher.
   note: ↑ Usually building agents
 
-ticker: [AI Agents, RAG & MCP, LangGraph, FastAPI, AWS, Cloud Scheduling Research, Competitive Programming]
+ticker: [LLM Agents, Hybrid RAG & pgvector, LangGraph, FastAPI, MCP Connectors, LLM Evals, Cloud Scheduling Research]
 
 about:
   heading: Engineer by trade. Researcher by habit.
   paragraphs:
     - >-
       I'm an Associate Software Engineer at Biz2X, where I build an internal AI
-      Engineering Platform that indexes 400+ company repositories alongside Jira,
-      turns tickets into Cursor-ready implementation prompts, and reviews merge
-      requests automatically.
+      Engineering Platform indexing 400+ repositories and historical Jira tickets
+      in pgvector with hybrid retrieval, HyDE, and code knowledge-graph edges —
+      evaluated by an 80/20 confidence rubric and paired with isolated-VM Cursor SDK
+      merge-request workflows.
     - >-
-      Before that I built 10 AI agents at MAQ Software with AutoGen, Semantic Kernel
-      and ChromaDB. My research, published in Scientific Reports (Nature Portfolio)
-      and IEEE, focuses on task scheduling and resource optimisation in heterogeneous
-      cloud environments.
+      Previously at MAQ Software, I built an OPQRST-guided patient intake agent
+      using hybrid retrieval (RRF) over PostgreSQL and deterministic emergency
+      escalation rules, cutting intake time by 66.7% and increasing clinician
+      capacity by 40%. My research, published in Scientific Reports (Nature
+      Portfolio) and IEEE, focuses on energy-constrained scheduling in heterogeneous
+      cloud systems.
     - >-
-      A competitive-programming background (ICPC Rank 73, 500+ problems) keeps me
-      honest about algorithms and efficiency.
+      An Institute Gold Medal (9.62 CGPA, IIIT Sonepat) and a competitive-programming
+      background (ICPC 2025 Kanpur Regional Rank 73, 500+ problems) keep my work
+      grounded in algorithms and systems reliability.
 
 stats:
   - { value: "2", label: Publications }
   - { value: "73", label: ICPC Rank }
   - { value: "500+", label: Problems solved }
-  - { value: "10+", label: AI agents built }
+  - { value: "400+", label: Repos indexed }
   - { value: "9.62", label: CGPA }
 
 contact:
   heading: Let's build something [loud.]
-  blurb: Open to new opportunities and collaborations in AI/ML. The inbox is always open.
+  blurb: Open to new opportunities and collaborations in AI/ML systems and backend engineering. The inbox is always open.
   email: lohith.its@gmail.com
   phone: "+91 73863 44894"
   phoneHref: "+917386344894"
   links:
-    - { label: LinkedIn, url: "https://www.linkedin.com/in/lohith-silaparasetti-232166260/" }
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/lohith-silaparasetti/" }
     - { label: GitHub,   url: "https://github.com/Techietal" }
 
 education:
@@ -80,23 +84,23 @@ education:
     start: Nov 2022
     end: May 2026
     location: Sonepat, Haryana
-    detail: "CGPA 9.62 · Gold Medalist, Batch 2022–2026"
+    detail: "CGPA 9.62/10 · Institute Gold Medalist, Batch 2022–2026"
 
 skills:
   - group: Programming & CS
-    items: [Python, C++, Java, JavaScript, SQL, Data Structures, Algorithms, OOP, DBMS]
-  - group: Generative AI & ML
-    items: [LLMs, Prompt Engineering, Structured Outputs, Embeddings, PyTorch, Scikit-Learn, XGBoost]
+    items: [Python, C++, Java, JavaScript, SQL, Data Structures & Algorithms, OOP, DBMS]
+  - group: LLMs & Evaluation
+    items: [Prompt Engineering, Tool Calling, Structured Outputs, Embeddings, LLM Evals, HyDE, Agent Memory, PyTorch, XGBoost]
   - group: Agents, RAG & MCP
-    items: [LangGraph, LangChain, AutoGen, Semantic Kernel, CrewAI, LlamaIndex, RAG Pipelines, ChromaDB, Model Context Protocol, Microsoft Copilot Studio]
+    items: [LangGraph, LangChain, Microsoft Agent Framework, Hybrid Retrieval (RRF), pgvector, ChromaDB, Knowledge Graphs, MCP]
   - group: Backend & Databases
-    items: [FastAPI, Node.js, Express, REST APIs, PostgreSQL, MySQL, SQLite, MongoDB, Redis, JWT, RBAC]
-  - group: Frontend, Cloud & DevOps
-    items: [Angular, React, AWS, Azure, Docker, Git, GitLab, GitHub Actions, CI/CD, Cursor, Cursor SDK, Kiro, SAP ABAP]
+    items: [FastAPI, Pydantic, Node.js, REST APIs, PostgreSQL, MySQL, MongoDB, Redis, Celery, JWT, RBAC]
+  - group: Cloud, DevOps & Web
+    items: [AWS, GCP (Cloud Run), Azure, Docker, GitLab CI/CD, GitHub Actions, React, Cursor SDK, Kiro]
 
 achievements:
-  - title: Gold Medalist
-    detail: Information Technology, Batch 2022–2026, IIIT Sonepat
+  - title: Institute Gold Medalist
+    detail: B.Tech in Information Technology, Batch 2022–2026, IIIT Sonepat (CGPA 9.62/10)
   - title: ICPC Rank 73
     detail: "Kanpur Regionals 2025 · 396th ICPC 2025 Preliminary · 431st ICPC 2024 Preliminary"
   - title: 4★ CodeChef

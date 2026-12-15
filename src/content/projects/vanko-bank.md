@@ -1,7 +1,7 @@
 ---
 title: Vanko Bank
 tagline: Cloud-native banking platform — onboarding, KYC, transfers and the full loan lifecycle on AWS.
-order: 2
+order: 3
 tech: [Angular, Node.js, Express, FastAPI, MongoDB, AWS, Docker, GitLab CI/CD]
 links:
   - { label: Source on GitLab, url: "https://gitlab.com/chatgpt-workspace/bank-application" }
